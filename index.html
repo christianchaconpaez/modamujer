@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <!-- CHECKLIST POR CLIENTE: 1) WhatsApp: variable WSP al final del archivo. 2) title, meta description y og:* (sin nombrar el mall actual). 3) canonical, og:url y og:image con el dominio real (URL completa). 4) JSON-LD: nombre, teléfono y rango de precios. 5) Instagram: buscar "instagram.com/" (3 lugares). 6) Bloques "Hoy encuéntranos" y "Próximas ubicaciones". 7) Productos e imágenes en img/. 8) Texto SEO y FAQ: solo paquete Full. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ropa de mujer en Santiago | ModaMujer — Vestidos, poleras, pañuelos y accesorios</title>
+    <meta name="description"
+        content="Ropa de mujer en Santiago: vestidos, poleras, blusas, faldas, pañuelos, collares, sombreros y carteras. Mira donde está nuestro stand hoy y consúltanos por WhatsApp.">
+    <meta name="keywords"
+        content="ropa de mujer Santiago, vestidos mujer Santiago, poleras mujer, blusas, faldas, pañuelos, collares, sombreros mujer, carteras mujer, ModaMujer">
+    <meta property="og:title" content="Ropa de mujer en Santiago | ModaMujer">
+    <meta property="og:description"
+        content="Ropa de mujer: vestidos, poleras, blusas, faldas, pañuelos, collares, sombreros y carteras. Mira donde estámos hoy.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.modamujer.cl/img/modamujer/hero.webp">
+    <meta property="og:url" content="https://www.modamujer.cl/">
+    <link rel="canonical" href="https://www.modamujer.cl/">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"ModaMujer","description":"Ropa de mujer en Santiago: vestidos, poleras, blusas, faldas, pañuelos, collares, sombreros y carteras.","address":{"@type":"PostalAddress","addressLocality":"Santiago","addressRegion":"Región Metropolitana","addressCountry":"CL"},"telephone":"+56912345678","priceRange":"$12.990 - $39.990"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        :root {
+            --color: #9D4A5E;
+            --color-suave: #FDECEA;
+            --crema: #FFF7F2;
+            --arena: #F7E3D8;
+            --texto: #4A2E33;
+            --muted: #9A7A7E
+        }
+
+        body {
+            font-family: "Jost", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            color: var(--texto);
+            background: #fffdfb
+        }
+
+        h1,
+        h2,
+        h3,
+        .serif {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -.01em;
+            line-height: 1.08
+        }
+
+        .navbar .nav-link {
+            font-weight: 500;
+            color: #6B4A50
+        }
+
+        .navbar .nav-link:hover {
+            color: var(--color)
+        }
+
+        .navbar-brand {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--color)
+        }
+
+        .hero {
+            background: linear-gradient(90deg, rgba(74, 46, 51, .62) 0%, rgba(74, 46, 51, .38) 48%, rgba(74, 46, 51, .12) 100%), url("img/modamujer/hero.webp") center / cover no-repeat;
+            padding: 7rem 0 7.5rem;
+            color: #fff;
+            min-height: 640px;
+            display: flex;
+            align-items: center
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 6.5vw, 4.2rem);
+            text-shadow: 0 2px 24px rgba(0, 0, 0, .25)
+        }
+
+        .hero .lead {
+            font-size: 1.18rem;
+            max-width: 520px;
+            text-shadow: 0 1px 12px rgba(0, 0, 0, .25)
+        }
+
+        .badge-suave {
+            background: rgba(255, 255, 255, .92);
+            color: #9D4A5E;
+            border-radius: 50rem;
+            padding: .45rem .9rem;
+            font-weight: 600;
+            font-size: .85rem
+        }
+
+        .donde {
+            background: rgba(255, 255, 255, .97);
+            color: var(--texto);
+            border-radius: 1.5rem;
+            padding: 1.6rem 1.7rem;
+            box-shadow: 0 18px 45px rgba(0, 0, 0, .22);
+            border: 0
+        }
+
+        .donde .lugar {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: clamp(1.6rem, 4.5vw, 2.1rem);
+            font-weight: 700;
+            color: var(--color);
+            line-height: 1.1
+        }
+
+        .btn-marca {
+            background: var(--color);
+            border-color: var(--color);
+            color: #fff;
+            font-weight: 700;
+            border-radius: 50rem;
+            padding: .75rem 1.4rem
+        }
+
+        .btn-marca:hover {
+            background: #fff;
+            color: var(--color);
+            border-color: var(--color)
+        }
+
+        .btn-wsp {
+            background: #1fa855;
+            border-color: #1fa855;
+            color: #fff;
+            font-weight: 700;
+            border-radius: 50rem;
+            padding: .75rem 1.4rem
+        }
+
+        .btn-wsp:hover {
+            background: #178a45;
+            color: #fff
+        }
+
+        .btn-instagram {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 600
+        }
+
+        .btn-claro {
+            background: #fff;
+            color: #9D4A5E;
+            font-weight: 700;
+            border-radius: 50rem;
+            padding: .75rem 1.4rem
+        }
+
+        .confianza {
+            background: var(--crema);
+            border-top: 1px solid #F7E3D8;
+            border-bottom: 1px solid #F7E3D8
+        }
+
+        .producto.card {
+            background: var(--crema);
+            border-radius: 1.4rem;
+            overflow: hidden;
+            border: 1px solid #F7E3D8;
+            transition: .25s
+        }
+
+        .producto:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(157, 74, 94, .14)
+        }
+
+        .producto .card-img-top {
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            width: 100%
+        }
+
+        .producto .precio {
+            color: var(--color);
+            font-weight: 800;
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 1.2rem
+        }
+
+        .ubicacion-card {
+            background: #fff;
+            border: 1px solid #F0CFC2;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            transition: .25s
+        }
+
+        .ubicacion-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(157, 74, 94, .14)
+        }
+
+        .ubicacion-card img {
+            width: 100%;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+            display: block
+        }
+
+        .ubicacion-card .ubi-nombre {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 600;
+            font-size: 1.15rem;
+            line-height: 1.2
+        }
+
+        .chip {
+            background: #fff;
+            border: 1px solid #F0CFC2;
+            border-radius: 50rem;
+            padding: .35rem .85rem;
+            font-size: .88rem;
+            font-weight: 600
+        }
+
+        .flotante {
+            position: fixed;
+            right: 1rem;
+            bottom: 1rem;
+            z-index: 1030;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, .28);
+            border-radius: 50rem;
+            padding: .85rem 1.3rem
+        }
+
+        .logo-ig {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #FDECEA;
+            box-shadow: 0 10px 28px rgba(157, 74, 94, .22)
+        }
+
+        .ig-handle {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 600;
+            font-size: 1.1rem
+        }
+
+        .qr {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            background: #fff;
+            padding: 6px;
+            border: 1px solid #ddd;
+            border-radius: 1rem
+        }
+
+        footer {
+            background: #4A2E33;
+            color: #FDECEA
+        }
+
+        footer a {
+            color: #fff
+        }
+
+        @media(max-width:768px) {
+            .hero {
+                padding: 2.5rem 0 3rem;
+                min-height: 0;
+                background: linear-gradient(180deg, rgba(74, 46, 51, .15) 0%, rgba(74, 46, 51, .65) 100%), url("img/modamujer/hero.webp") center / cover no-repeat
+            }
+
+            .hero h1 {
+                font-size: 2.1rem
+            }
+        }
+        @media(max-width:768px) {
+            .hero .lead { font-size: 1rem }
+            .donde { padding: 1.2rem 1.3rem }
+            .producto .card-body { padding: .75rem !important }
+            .producto .card-text.small { font-size: .78rem }
+            .producto .precio { font-size: 1.05rem }
+        }
+
+        footer { padding-bottom: 4.5rem !important }
+    
+/* === TIPOGRAFÍA DEL NICHO === */
+body { font-family: "Jost", system-ui, sans-serif; font-weight: 300; }
+h1, h2, h3, h4, .display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; letter-spacing: 0.01em;
+}
+p, li, a, span, small, label, input, textarea, .btn { font-family: "Jost", system-ui, sans-serif; }
+.btn, .badge, .nav-link { font-weight: 500; }
+
+</style>
+
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Dónde compro ropa de mujer en Santiago?","acceptedAnswer":{"@type":"Answer","text":"En nuestro stand. En la sección Hoy estamos en verás el mall y las fechas actuales."}},{"@type":"Question","name":"¿Qué me recomiendan para regalar?","acceptedAnswer":{"@type":"Answer","text":"El pañuelo de seda y el collar dorado son los favoritos para regalar. La cartera de cuero también es muy pedida."}}]}</script>
+</head>
+
+<body>
+
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand mb-0" href="#">
+                <img src="img/modamujer/logo.webp" alt="Logo ModaMujer" width="40" height="40"
+                    class="d-inline-block rounded-circle">
+                ModaMujer
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="#productos">Nuestros productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#donde">Dónde encontrarnos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proximos">Próximas ubicaciones</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-wsp"
+                            href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por"
+                            target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Escríbenos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Hero Section | Estructura: section > container > rows. Cada row es independiente: edita, mueve o borra una sin tocar las demás. Sin cambios visuales: mismos IDs, clases, textos y estilos.-->
+    <section class="hero" id="hero">
+        <div class="container">
+            <!--Row principal: texto (izquierda) + tarjeta "Hoy estamos en" (derecha)-->
+            <div class="row align-items-center g-4" id="hero-row-principal">
+                <!--Columna izquierda-->
+                <div class="col-lg-7">
+                    <!--Row: título-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <h1 class="mt-3 mb-3">Ropa de mujer que te hace sentir hermosa, en Santiago</h1>
+                        </div>
+                    </div>
+                    <!--Row: descripción-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <p class="lead mb-4">Vestidos, poleras, blusas, faldas, pañuelos, collares, sombreros y carteras. Prendas y accesorios para todos los días y para ocasiones especiales. Nos encuentras en distintos malls de Santiago.</p>
+                        </div>
+                    </div>
+                    <!--Row: botones-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="d-flex flex-wrap gap-2"><a class="btn btn-claro" href="#productos"><i
+                                        class="bi bi-bag-heart me-1"></i>Ver productos</a>
+                                <!-- <a
+                                    class="btn btn-wsp" href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Pregunta por WhatsApp</a> 
+                                    -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--Columna derecha-->
+                <div class="col-lg-5">
+                    <!--Row: tarjeta "Hoy estamos en"-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="donde" id="donde">
+                                <!--Row: título de la tarjeta-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="lead mb-3 fw-semibold"><i class="bi bi-geo-alt-fill me-1"></i>Hoy
+                                            encuéntranos en:</p>
+                                        <img src="img/ubicaciones/mall-plaza-vespucio.webp"
+                                            class="img-fluid w-100 rounded-3 mb-3 d-none d-md-block"
+                                            style="aspect-ratio:16/9;object-fit:cover"
+                                            alt="Mall Plaza Vespucio, La Florida" loading="lazy">
+                                    </div>
+                                </div>
+                                <!--Row: lugar-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="lugar mb-2">Mall Plaza Vespucio</p>
+                                        <p class="">Primer piso, hall central.</p>
+                                    </div>
+                                </div>
+                                <!--Row: fechas / comuna-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="mb-4 text-secondary"><i class="bi bi-geo-alt me-1"></i>La Florida
+                                            &nbsp;·&nbsp; <i class="bi bi-calendar-event me-1"></i>del 1 dic al 15 dic
+                                        </p>
+                                    </div>
+                                </div>
+                                <!--Row: botón Cómo llegar-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <div class="d-grid gap-2"><a class="btn btn-marca btn-lg"
+                                                href="https://www.google.com/maps/search/?api=1&query=Mall+Plaza+Vespucio"
+                                                target="_blank" rel="noopener"><i class="bi bi-geo-alt me-1"></i>Cómo
+                                                llegar</a></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Franja Beige-->
+    <!--
+    <section class="confianza py-3">
+        <div class="container d-flex flex-wrap gap-3 justify-content-center small fw-semibold"><span><i class="bi bi-hand-heart me-1"></i>Tallas y asesoría en el stand</span><span><i class="bi bi-whatsapp me-1"></i>Consulta por WhatsApp</span><span><i class="bi bi-geo-alt me-1"></i>Encuéntranos hoy</span></div>
+    </section>
+-->
+    <main>
+
+        <!--Nuestros Productos-->
+        <section class="py-5" id="productos">
+            <div class="container py-5">
+                <h2 class="mb-1">Nuestros productos</h2>
+                <p class="text-secondary mb-4">Precios referenciales. Consulta stock por WhatsApp.</p>
+                <div class="row g-3 g-md-4 my-1">
+                    <!-- Para editar un producto: cambia el texto, precio, foto (src) o descripción dentro de su <article>. Para agregar uno: copia un <div class="col-12..."> completo y pégalo debajo. Para quitarlo: borra ese bloque. -->
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/panuelo-seda-estampado.webp" class="card-img-top" alt="Pañuelo de seda estampado" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Mas pedido</div><h3 class="card-title h6 mb-1">Pañuelo de seda estampado</h3><p class="card-text precio mb-1">$14.990</p><p class="card-text small text-secondary mb-2">Pañuelo de seda con estampado floral en tonos rosados y terracota. Suave, liviano y perfecto para levantar cualquier look.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/collar-dorado-delicado.webp" class="card-img-top" alt="Collar dorado delicado" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Delicado</div><h3 class="card-title h6 mb-1">Collar dorado delicado</h3><p class="card-text precio mb-1">$12.990</p><p class="card-text small text-secondary mb-2">Collar dorado delicado con dije pequeño. Ideal para todos los días y para regalar.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/polera-basica-rosa.webp" class="card-img-top" alt="Polera básica rosa" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Básico</div><h3 class="card-title h6 mb-1">Polera básica rosa</h3><p class="card-text precio mb-1">$16.990</p><p class="card-text small text-secondary mb-2">Polera básica de algodon en rosado suave. Cómoda, fresca y fácil de combinar con falda o jeans.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/vestido-floral-verano.webp" class="card-img-top" alt="Vestido floral verano" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Verano</div><h3 class="card-title h6 mb-1">Vestido floral verano</h3><p class="card-text precio mb-1">$29.990</p><p class="card-text small text-secondary mb-2">Vestido floral de verano en tonos coral y crema. Fresco, femenino y con caída suave.</p></div></article>
+                    </div>
+                </div>
+
+                <div class="row g-3 g-md-4 my-1">
+                    <!-- Para editar un producto: cambia el texto, precio, foto (src) o descripción dentro de su <article>. Para agregar uno: copia un <div class="col-12..."> completo y pégalo debajo. Para quitarlo: borra ese bloque. -->
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/sombrero-paja.webp" class="card-img-top" alt="Sombrero de paja" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Verano</div><h3 class="card-title h6 mb-1">Sombrero de paja</h3><p class="card-text precio mb-1">$19.990</p><p class="card-text small text-secondary mb-2">Sombrero de paja con cinta rosada. Protege del sol y completa tu look de verano.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/cartera-cuero-caramelo.webp" class="card-img-top" alt="Cartera de cuero caramelo" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Clasico</div><h3 class="card-title h6 mb-1">Cartera de cuero caramelo</h3><p class="card-text precio mb-1">$39.990</p><p class="card-text small text-secondary mb-2">Cartera de cuero en color caramelo, con correa larga y cierre dorado. Espaciosa y elegante.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/blusa-satinada.webp" class="card-img-top" alt="Blusa satinada" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Elegante</div><h3 class="card-title h6 mb-1">Blusa satinada</h3><p class="card-text precio mb-1">$24.990</p><p class="card-text small text-secondary mb-2">Blusa satinada en champaña rosado. Brillo suave, ideal para la oficina o una salida.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/modamujer/falda-midi-terracota.webp" class="card-img-top" alt="Falda midi terracota" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Tendencia</div><h3 class="card-title h6 mb-1">Falda midi terracota</h3><p class="card-text precio mb-1">$22.990</p><p class="card-text small text-secondary mb-2">Falda midi plisada en terracota. Cómoda, con movimiento y perfecta con polera o blusa.</p></div></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Próximas Ubicaciones-->
+        <section class="py-5 bg-light" id="proximos">
+            <div class="container py-5">
+                <h2 class="mb-1">Próximas ubicaciones</h2>
+                <p class="text-secondary mb-4">Nos vamos moviendo de mall en mall. Guarda esta página para saber dónde
+                    encontrarnos.</p>
+                <div class="row g-3 g-md-4">
+                    <!-- Para editar una ubicación: cambia el lugar, las fechas o la foto (src). Para agregar una: copia un <div class="col-12..."> completo. -->
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <article class="card ubicacion-card h-100 border-0">
+                            <img src="img/ubicaciones/costanera-center.webp" class="card-img-top"
+                                alt="Stand en Costanera Center" loading="lazy">
+                            <div class="card-body p-3 p-md-4">
+                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Costanera
+                                    Center</h3>
+                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>16 dic
+                                    al 31 dic</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <article class="card ubicacion-card h-100 border-0">
+                            <img src="img/ubicaciones/mall-plaza-egana.webp" class="card-img-top"
+                                alt="Stand en Mall Plaza Egaña" loading="lazy">
+                            <div class="card-body p-3 p-md-4">
+                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Mall Plaza
+                                    Egaña</h3>
+                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>2 ene
+                                    al 15 ene</p>
+                            </div>
+                        </article>
+                    </div><div class="col-6 col-md-6 col-lg-3"><article class="card ubicacion-card h-100 border-0"><img src="img/ubicaciones/cenco-mall-florida-center.webp" class="card-img-top" alt="Stand en Cenco Mall Florida Center" loading="lazy"><div class="card-body p-3 p-md-4"><h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Cenco Mall Florida Center</h3><p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>Fecha por confirmar</p></div></article></div>
+                </div>
+            </div>
+        </section>
+
+        <!--Síguenos-->
+        <section class="py-5" id="redes">
+            <div class="container">
+                <div class="row justify-content-center g-4 text-center">
+                    <div class="col-12">
+                        <a href="https://instagram.com/modamujer" target="_blank" rel="noopener"
+                            aria-label="Ver Instagram de ModaMujer"><img class="logo-ig mx-auto d-block"
+                                src="img/modamujer/logo.webp" alt="Logo de Instagram de ModaMujer"></a>
+                        <p class="ig-handle mt-2 mb-0">@modamujer</p>
+                        <p class="small text-secondary mb-0">Ropa y accesorios de mujer en Santiago</p>
+                    </div>
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <h2 class="mb-2">Síguenos para saber dónde estaremos</h2>
+                        <p class="mb-3 mx-auto" style="max-width:520px">Guarda esta página o escanea el código:
+                            <b>siempre te mostrará el lugar</b> donde estámos.
+                        </p>
+                        <a class="btn btn-marca btn-instagram" href="https://instagram.com/modamujer" target="_blank"
+                            rel="noopener"><i class="bi bi-instagram me-2"></i>Ver en Instagram</a>
+                    </div>
+                    <div class="col-12">
+                        <img class="qr mx-auto d-block" src="img/modamujer/qr-code.webp" alt="Código QR de este sitio">
+                        <p class="small text-secondary mt-2 mb-0">Escanea y guarda esta página</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Ropa y accesorios de mujer en Santiago-->
+        <section class="py-5" id="ropa-mujer-santiago">
+            <div class="container mb-5">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <h2 class="mb-3">Ropa y accesorios de mujer en Santiago, hechas a mano en Santiago</h2>
+                        <p>En <strong>ModaMujer</strong> encuentras <strong>ropa de mujer en Santiago</strong>: <strong>vestidos de mujer</strong>, <strong>poleras</strong>, <strong>blusas</strong>, <strong>faldas</strong>, <strong>pañuelos</strong>, <strong>collares</strong>, <strong>sombreros</strong> y <strong>carteras</strong>. Prendas para todos los días y para ocasiones especiales, con tallas y asesoría en nuestro stand.</p>
+                        <p>Tenemos <strong>vestidos florales</strong>, <strong>poleras básicas</strong> y <strong>carteras de cuero</strong>. Si buscas un <strong>regalo para mujer en Santiago</strong> o un look completo para el verano, escríbenos por WhatsApp y te ayudamos a elegir.</p>
+                        <p class="mb-0">Nos encuentras en distintos malls de Santiago. Esta página siempre
+                            muestra dónde estamos hoy, para que nos encuentres fácil.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="p-5 rounded-4" style="background:#FDECEA">
+                            <h3 class="h3 pb-2">¿Por qué elegir ModaMujer?</h3>
+                            <ul class="mb-0">
+                                <li>Prendas y accesorios seleccionados, de buena calidad.</li>
+                                <li>Tallas y asesoría en el stand.</li>
+                                <li>Precios claros y stock por WhatsApp.</li>
+                                <li>Recogida fácil en el mall donde estámos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Preguntas Frecuentes-->
+        <section class="py-5 bg-light" id="preguntas">
+            <div class="container py-5">
+                <h2 class="mb-4">Preguntas frecuentes</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Dónde compro ropa de mujer en Santiago?</h3>
+                        <p class=" mb-0">En nuestro stand. Arriba en “Hoy estamos en” verás el
+                            mall y las fechas actuales, con botón para llegar con el mapa.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Qué me recomiendan para regalar?</h3>
+                        <p class="mb-0">El pañuelo de seda y el collar dorado son los favoritos para regalar. La cartera de cuero también es muy pedida.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Tienen todas las tallas?</h3>
+                        <p class="mb-0">Trabajamos tallas S a XL segun el modelo. Escribenos por WhatsApp con el producto que te gusta y te confirmamos la talla disponible.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Hacen pedidos por WhatsApp?</h3>
+                        <p class="mb-0">Sí. Toca “Consultar” en el producto que te guste y te llega
+                            el mensaje listo para enviar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer-->
+    <footer class="py-4">
+        <div class="container small d-flex flex-wrap justify-content-between gap-2">
+            <span>ModaMujer · 2026</span>
+            <span><a href="https://instagram.com/modamujer" target="_blank" rel="noopener"><i class="bi bi-instagram me-1"></i>@modamujer</a> · <a href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por" target="_blank" rel="noopener">WhatsApp</a></span>
+            <span>Sitio por <a href="https://chaconmarketing.cl" target="_blank" rel="noopener">Chacón Marketing</a></span>
+        </div>
+    </footer>
+
+    <a class="btn btn-wsp flotante"
+        href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por" target="_blank"
+        rel="noopener"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>document.querySelectorAll('#menuPrincipal .nav-link').forEach(function (a) { a.addEventListener('click', function () { var m = document.getElementById('menuPrincipal'); if (m && m.classList.contains('show')) { var b = document.querySelector('[data-bs-target="#menuPrincipal"]'); if (b) b.click(); } }) });</script>
+    <script>
+        /* ===== CONFIGURACIÓN POR CLIENTE ===== */
+        var WSP = "56912345678"; // WhatsApp con código de país, sin +
+        document.querySelectorAll('[data-wsp]').forEach(function (a) {
+            a.href = 'https://wa.me/' + WSP + '?text=' + a.getAttribute('data-wsp');
+        });
+    </script>
+</body>
+
+</html>
